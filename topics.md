@@ -80,6 +80,7 @@
 - [obsidian](#obsidian)
 - [open-source](#open-source)
 - [others](#others)
+- [package-manager](#package-manager)
 - [php](#php)
 - [privacy](#privacy)
 - [productivity](#productivity)
@@ -246,6 +247,7 @@
 
 ## developer-tools 
 
+- [flox/flox](https://github.com/flox/flox) - The Deterministic Foundation for your SDLC
 - [jarun/nnn](https://github.com/jarun/nnn) - n³ The unorthodox terminal file manager
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 
@@ -604,6 +606,10 @@
 - [erluxman/awesomefluttertips](https://github.com/erluxman/awesomefluttertips) - ❤️ Awesome Flutter Tips and Tricks  ❤️
 - [MichaelAquilina/zsh-history-filter](https://github.com/MichaelAquilina/zsh-history-filter) - 🔍 Zsh plugin to filter out some commands from being added to you history
 
+## package-manager 
+
+- [flox/flox](https://github.com/flox/flox) - The Deterministic Foundation for your SDLC
+
 ## php 
 
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) - An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.
@@ -654,6 +660,7 @@
 
 ## rust 
 
+- [flox/flox](https://github.com/flox/flox) - The Deterministic Foundation for your SDLC
 - [storytold/filmcraft](https://github.com/storytold/filmcraft) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [CyberTimon/RapidRAW](https://github.com/CyberTimon/RapidRAW) - A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
